@@ -1,0 +1,20 @@
+# Environment files and API keys
+.env
+**/.env
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+
+# Other unnecessary files
+.DS_Store
+*.zip
